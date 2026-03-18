@@ -19,6 +19,7 @@ public class DriverManager {
 
     @Before(order = 0)
     public void setUp() {
+
         // Detectar SO
         String os = System.getProperty("os.name").toLowerCase();
 
